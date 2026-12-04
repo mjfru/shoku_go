@@ -178,6 +178,7 @@ export const dryGoods = [
 	"Sugar",
 	"Onion Soup Mix",
 	"Cinnamon",
+  "Tomatoes w/ Chilies"
 ].sort();
 
 export const protein = [
@@ -205,6 +206,7 @@ export const protein = [
 	"Halibut",
 	"Salmon",
 	"Chuck Roast",
+  "Chicken Leg Quarters"
 ].sort();
 
 export const dairy = [
@@ -282,6 +284,7 @@ export const other = [
 	"Bleach",
 	"Mailer Envelope",
 	"Firewood",
+  "Dishwand Replacement"
 ].sort();
 
 export const drinks = [

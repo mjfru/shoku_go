@@ -178,7 +178,8 @@ export const dryGoods = [
 	"Sugar",
 	"Onion Soup Mix",
 	"Cinnamon",
-  "Tomatoes w/ Chilies"
+	"Tomatoes w/ Chilies",
+	"Crushed Tomatoes",
 ].sort();
 
 export const protein = [
@@ -206,7 +207,7 @@ export const protein = [
 	"Halibut",
 	"Salmon",
 	"Chuck Roast",
-  "Chicken Leg Quarters"
+	"Chicken Leg Quarters",
 ].sort();
 
 export const dairy = [
@@ -284,7 +285,8 @@ export const other = [
 	"Bleach",
 	"Mailer Envelope",
 	"Firewood",
-  "Dishwand Replacement"
+	"Dishwand Replacement",
+	"Deodorant",
 ].sort();
 
 export const drinks = [
@@ -306,7 +308,7 @@ export const drinks = [
 	"Fridge Beer (12) - Guinness",
 	"Yerba Maté",
 	"Apple Cider",
-  "Egg nog",
+	"Egg nog",
 ].sort();
 
 export const mealList = [
@@ -521,5 +523,9 @@ export const mealList = [
 	{
 		name: "Carbonnade Flamande",
 		url: "https://www.instagram.com/p/DfNZ_CCAIdZ/",
+	},
+	{
+		name: "Lasagna Soup",
+		url: "",
 	},
 ].sort((a, b) => a.name.localeCompare(b.name));
